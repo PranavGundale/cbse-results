@@ -1,0 +1,279 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f8f9fa;
+            color: #343a40;
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 15px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 950px;
+            width: 100%;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 0 12px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+            margin-bottom: 15px;
+        }
+
+        .header {
+            background: #e9ecef;
+            color: #004085;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid #ced4da;
+        }
+
+        .header-logo {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: white;
+            background-color: #007bff;
+            border-radius: 50%;
+        }
+
+        .header h1 {
+            font-size: 1.6rem;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        .header h2 {
+            font-size: 1.1rem;
+            color: #6c757d;
+            font-weight: 400;
+            margin-bottom: 0;
+        }
+
+        .search-section {
+            padding: 20px;
+            background: #f8f9fa;
+            border-bottom: 1px solid #ced4da;
+            text-align: center;
+            display: flex; /* Ensure flex for centering input */
+            justify-content: center;
+        }
+
+        .search-form {
+            display: flex;
+            gap: 10px;
+            max-width: 450px;
+            width: 100%; /* Make search form responsive */
+            margin: 0 auto;
+        }
+
+        .search-input {
+            flex: 1;
+            padding: 10px;
+            border: 1px solid #ced4da;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+
+        .search-input:focus {
+            outline: none;
+            border-color: #007bff;
+            box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+        }
+
+        .search-btn {
+            padding: 10px 15px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+
+        .search-btn:hover {
+            background-color: #0056b3;
+        }
+
+        .result-card {
+            padding: 20px;
+            display: none; /* Hidden by default */
+        }
+
+        .result-header {
+            padding-bottom: 12px;
+            border-bottom: 1px solid #ced4da;
+            margin-bottom: 12px;
+        }
+
+        .student-info {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            font-size: 1rem;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: baseline;
+        }
+
+        .info-label {
+            font-weight: bold;
+            color: #495057;
+            min-width: 150px;
+            flex-shrink: 0;
+            text-align: left;
+            padding-right: 12px;
+        }
+
+        .info-value {
+            color: #343a40;
+            flex-grow: 1;
+            word-wrap: break-word;
+            white-space: normal;
+        }
+
+        .marks-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        .marks-table th, .marks-table td {
+            padding: 10px;
+            border-bottom: 1px solid #e0e0e0;
+            text-align: left;
+            font-size: 1rem;
+        }
+
+        .marks-table th {
+            background-color: #007bff;
+            color: white;
+            font-weight: bold;
+        }
+
+        .marks-table tbody tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        .subject-code {
+            font-weight: bold;
+            color: #6c757d;
+        }
+
+        .marks-th, .marks-ia {
+            text-align: center;
+        }
+
+        .summary-section {
+            background: #f8f9fa;
+            padding: 15px;
+            border-top: 1px solid #ced4da;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .summary-item {
+            text-align: center;
+            padding: 10px;
+            background: white;
+            border-radius: 4px;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+        }
+
+        .summary-label {
+            font-size: 0.85rem;
+            color: #6c757d;
+            margin-bottom: 5px;
+        }
+
+        .summary-value {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #28a745;
+        }
+
+        .grade {
+            color: #17a2b8;
+        }
+
+        .error-message {
+            background-color: #f8d7da;
+            color: #721c24;
+            padding: 15px;
+            border: 1px solid #f5c6cb;
+            border-radius: 4px;
+            text-align: center;
+            margin-top: 20px;
+            display: none;
+            font-size: 1rem;
+        }
+
+        .action-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .action-button {
+            padding: 12px 20px;
+            background-color: #6c757d;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+
+        .action-button:hover {
+            background-color: #5a6268;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .search-form {
+                flex-direction: column;
+            }
+            .summary-section {
+                grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            }
+            .header h1 {
+                font-size: 1.4rem;
+            }
+            .header h2 {
+                font-size: 1rem;
+            }
+            .search-input, .search-btn, .marks-table th, .marks-table td {
+                font-size: 0.95rem;
+            }
+            .info-label {
+                min-width: 120px;
+            }
+            .summary-label {
+                font-size: 0.8rem;
+            }
+            .summary-value {
+                font-size: 1.1rem;
+            }
+            .action-buttons {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }

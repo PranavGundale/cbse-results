@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>CBSE Result Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-logo">CBSE</div>
+            <h1>CENTRAL BOARD OF SECONDARY EDUCATION</h1>
+            <h2>SECONDARY SCHOOL EXAMINATION (CLASS X) RESULTS 2025</h2>
+        </div>
+
+        <div class="search-section" id="searchSection">
+            <div class="search-form">
+                <input type="text" class="search-input" id="searchInput" placeholder="Enter student name or roll number"/>
+                <button class="search-btn" onclick="searchResult()">Get Result</button>
+            </div>
+        </div>
+
+        <div class="result-card" id="resultCard">
+            <div class="result-header">
+                <div class="student-info" id="studentInfo"></div>
+            </div>
+            <table class="marks-table">
+                <thead>
+                    <tr>
+                        <th>S.CODE</th>
+                        <th>SUBJECT</th>
+                        <th class="marks-th">TH</th>
+                        <th class="marks-ia">IA/PRAC.</th>
+                        <th>TOTAL</th>
+                        <th>GRADE</th>
+                    </tr>
+                </thead>
+                <tbody id="marksTableBody"></tbody>
+            </table>
+            <div class="summary-section">
+                <div class="summary-item">
+                    <div class="summary-label">Total Marks</div>
+                    <div class="summary-value" id="totalMarks">-</div>
+                </div>
+                <div class="summary-item">
+                    <div class="summary-label">Overall Total Rank</div>
+                    <div class="summary-value" id="overallTotalRank">-</div>
+                </div>
+                <div class="summary-item">
+                    <div class="summary-label">Best of 5 Marks</div>
+                    <div class="summary-value" id="bestMarks">-</div>
+                </div>
+                <div class="summary-item">
+                    <div class="summary-label">Best of 5 Rank</div>
+                    <div class="summary-value" id="bestFiveRank">-</div>
+                </div>
+                <div class="summary-item">
+                    <div class="summary-label">Percentage</div>
+                    <div class="summary-value" id="percentage">-</div>
+                </div>
+                <div class="summary-item">
+                    <div class="summary-label">Overall Grade</div>
+                    <div class="summary-value grade" id="overallGrade">-</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="error-message" id="errorMessage"></div>
+    </div>
+
+    <div class="action-buttons">
+        <button class="action-button" id="seeAnotherResultBtn" onclick="resetPage()" style="display:none;">See Another Result</button>
+    </div>
+	<script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
